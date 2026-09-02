@@ -3,8 +3,8 @@
 class InputDevice
 {
 public:
-	InputDevice() = default;
-	~InputDevice() = default;
+	InputDevice();
+	virtual ~InputDevice();
 
 	void Update();
 };

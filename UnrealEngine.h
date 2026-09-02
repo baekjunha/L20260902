@@ -9,8 +9,9 @@ public:
 	InputDevice Input;
 
 public:
-	UnrealEngine() = default;
-	~UnrealEngine() = default;
+	UnrealEngine();
+
+	virtual ~UnrealEngine();
 
 	void ProcessInput();
 	void Tick();

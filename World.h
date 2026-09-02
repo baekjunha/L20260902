@@ -7,8 +7,8 @@ public:
 	Actor Actors;
 
 public:
-	World() = default;
-	~World() = default;
+	World();
+	virtual ~World();
 
 	void AddActor(Actor actor);
 	void Tick();
